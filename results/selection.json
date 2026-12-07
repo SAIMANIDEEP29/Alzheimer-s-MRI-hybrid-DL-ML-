@@ -1,0 +1,4 @@
+{
+  "baseline_architecture": "resnet18",
+  "demo": "fusion"
+}

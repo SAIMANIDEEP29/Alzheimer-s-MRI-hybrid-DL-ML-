@@ -1,0 +1,22 @@
+{
+  "input_counts": {
+    "MildDemented": 896,
+    "ModerateDemented": 64,
+    "NonDemented": 3200,
+    "VeryMildDemented": 2240
+  },
+  "retained_counts": {
+    "MildDemented": 896,
+    "ModerateDemented": 64,
+    "NonDemented": 3200,
+    "VeryMildDemented": 2240
+  },
+  "unreadable": [],
+  "discarded": [],
+  "hash_radius": 4,
+  "foreground_mae_threshold": 8.0,
+  "patient_mapping_supplied": false,
+  "group_count": 1707,
+  "largest_group": 32,
+  "independent_patients": "unknown; no patient IDs supplied"
+}
